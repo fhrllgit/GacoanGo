@@ -1,0 +1,8 @@
+{
+    "produk": [
+        { "id": 1, "harga": 10000,"img": "http://localhost:5173/src/assets/img/gcoanlv1.png", "nama": "MIE GACOAN LEVEL 1" },
+        { "id": 2, "harga": 9500, "img": "http://localhost:5173/src/assets/img/udangkeju.png", "nama": "UDANG KEJU" },
+        { "id": 3, "harga": 9500, "img": "http://localhost:5173/src/assets/img/udangrambutan.png", "nama": "UDANG RAMBUTAN" },
+        { "id": 4, "harga": 9500, "img": "http://localhost:5173/src/assets/img/esgobak.png", "nama": "ES GOBAK SODOR" }
+    ]
+}
